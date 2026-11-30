@@ -116,7 +116,7 @@ function FeaturedPostItem({ post, index }: { post: BlogPost; index: number }) {
                   <Calendar className="size-4 shrink-0" />
                 </AvatarFallback>
               </Avatar>
-              {formatDate(post.metadata.publishedAt)}
+              {formatDate(post.metadata.publishedAt, locale)}
             </div>
           </div>
           <Link
@@ -179,7 +179,7 @@ function RecentPostItem({ post }: { post: BlogPost }) {
                   <Calendar className="size-4 shrink-0" />
                 </AvatarFallback>
               </Avatar>
-              {formatDate(post.metadata.publishedAt)}
+              {formatDate(post.metadata.publishedAt, locale)}
             </div>
           </div>
         </div>
