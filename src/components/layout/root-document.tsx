@@ -1,10 +1,9 @@
 import 'flag-icons/css/flag-icons.min.css'
+import '@/index.css'
 
 import { preload } from 'react-dom'
 
-import type { Metadata } from 'next'
-
-import '../index.css'
+import type { Locale } from '@/lib/locales'
 
 const heroImages = [
   '/images/heroes/home.avif',
@@ -15,21 +14,6 @@ const heroImages = [
   '/images/heroes/platform.avif',
   '/images/heroes/services.avif',
 ]
-
-export const metadata: Metadata = {
-  metadataBase: new URL('https://modelverse.online'),
-  title: 'Modelverse',
-  description: 'Cybersecurity Risk & Compliance management',
-  openGraph: {
-    siteName: 'Modelverse',
-    type: 'website',
-    images: [{ url: '/og-image.png', width: 1200, height: 630 }],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    images: ['/og-image.png'],
-  },
-}
 
 const organizationSchema = {
   '@context': 'https://schema.org',
@@ -59,9 +43,16 @@ const websiteSchema = {
   url: 'https://modelverse.online',
 }
 
-export default function RootLayout({
+/**
+ * The HTML document shell (`<html>`, `<head>`, `<body>`) shared by the English
+ * and the `[locale]` root layouts and the global 404 page. Each passes its own
+ * `lang`, so the static HTML of every page declares the page's language.
+ */
+export function RootDocument({
+  lang,
   children,
 }: {
+  lang: Locale
   children: React.ReactNode
 }) {
   heroImages.forEach((src) =>
@@ -69,7 +60,7 @@ export default function RootLayout({
   )
 
   return (
-    <html lang="en">
+    <html lang={lang}>
       <head>
         <link
           rel="alternate"

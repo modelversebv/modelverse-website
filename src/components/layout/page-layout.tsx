@@ -55,6 +55,7 @@ export const Layout = forwardRef<HTMLDivElement, LayoutProps>(
         content: contentRef.current,
         smoothWheel: true,
         lerp: 0.08,
+        autoRaf: true,
       })
       lenisRef.current = lenis
 
@@ -82,12 +83,6 @@ export const Layout = forwardRef<HTMLDivElement, LayoutProps>(
       }
 
       window.addEventListener('click', handleAnchorClick)
-
-      function raf(time: number) {
-        lenis.raf(time)
-        requestAnimationFrame(raf)
-      }
-      requestAnimationFrame(raf)
 
       return () => {
         window.removeEventListener('click', handleAnchorClick)

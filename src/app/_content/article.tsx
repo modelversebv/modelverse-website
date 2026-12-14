@@ -106,7 +106,7 @@ export function ArticleContent({
                       <Calendar className="size-4 shrink-0" />
                     </AvatarFallback>
                   </Avatar>
-                  {formatDate(metadata.publishedAt)}
+                  {formatDate(metadata.publishedAt, locale)}
                 </div>
                 <div className="flex shrink-0 flex-row items-center-safe gap-2">
                   <Avatar>

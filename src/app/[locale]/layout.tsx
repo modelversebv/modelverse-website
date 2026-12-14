@@ -1,7 +1,11 @@
 import { notFound } from 'next/navigation'
 
+import { RootDocument } from '@/components/layout/root-document'
 import { SUPPORTED_LOCALES, type Locale } from '@/lib/locales'
+import { siteMetadata } from '@/lib/metadata'
 import { IntlProvider } from '@/providers/IntlProvider'
+
+export const metadata = siteMetadata
 
 export function generateStaticParams() {
   return SUPPORTED_LOCALES.filter((l) => l !== 'en').map((locale) => ({
@@ -9,6 +13,7 @@ export function generateStaticParams() {
   }))
 }
 
+/** Root layout of the prefixed pages (`/nl`, `/es`): `<html lang>` follows the URL's locale. */
 export default async function LocaleLayout({
   children,
   params,
@@ -21,5 +26,9 @@ export default async function LocaleLayout({
     notFound()
   }
 
-  return <IntlProvider locale={locale as Locale}>{children}</IntlProvider>
+  return (
+    <RootDocument lang={locale as Locale}>
+      <IntlProvider locale={locale as Locale}>{children}</IntlProvider>
+    </RootDocument>
+  )
 }

@@ -140,12 +140,13 @@ export function Footer({ onManagePrivacy }: FooterProps) {
           </p>
 
           <div className="flex flex-col text-right">
-            <p
-              className="cursor-pointer hover:text-white"
+            <button
+              type="button"
+              className="cursor-pointer text-right hover:text-white"
               onClick={() => onManagePrivacy(true)}
             >
               {t('footer.privacy')}
-            </p>
+            </button>
             <Link
               href="https://modelverse-1.statuspage.io/"
               target="_blank"
