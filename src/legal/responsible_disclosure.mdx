@@ -1,0 +1,99 @@
+export const metadata = {
+  title: 'Responsible Disclosure – Modelverse B.V.',
+  last_updated: '15-12-2026',
+  effective_date: '15-12-2026',
+}
+
+## 1. Introduction
+
+Security is our profession, and we take the security of our own systems and our customers' data seriously. Even so, a vulnerability can slip through. If you find one, please tell us, so that we can fix it before anyone misuses it.
+
+This policy explains how to report a vulnerability, what you may and may not do when you look for one, and what you can expect from us. It is not an invitation to scan our systems extensively. We monitor them ourselves.
+
+## 2. How to Report
+
+Send an email to [secops@modelverse.online](mailto:secops@modelverse.online), in English or Dutch. Please include:
+
+- the URL, or the screen or function in the platform, where you found the problem;
+- a description of the vulnerability and what someone could do with it;
+- the steps to reproduce it, with screenshots if they help;
+- the date and time of your tests, and the account or IP address you used;
+- how we can reach you if we have questions.
+
+Please do not email personal data, passwords or customer data. If you need them to explain the problem, tell us, and we will agree on a secure way to share them.
+
+You may report anonymously or under a pseudonym. Without contact details, we cannot ask questions or keep you informed.
+
+## 3. Scope
+
+This policy covers:
+
+- the website **modelverse.online**;
+- the **Modelverse platform (MV-IR)**, our risk and compliance management application on Microsoft Power Platform, including the components, integrations and APIs that we built for it.
+
+This policy does not cover:
+
+- **Microsoft's own services**, such as Power Platform, Dataverse, Microsoft Entra ID and Azure. Report vulnerabilities in these to the [Microsoft Security Response Center](https://msrc.microsoft.com/report/vulnerability). If you are not sure whether a problem lies with us or with Microsoft, report it to us, and we will help you work it out.
+- **Our customers' environments and data.** We cannot give permission to test these on a customer's behalf.
+- **Other third-party services** that we use or link to, such as our status page, Google Maps and YouTube.
+
+## 4. Rules for Testing
+
+Please:
+
+- test the platform only with an account that was issued to you, and only within the access you were given;
+- do no more than is needed to show that the vulnerability exists;
+- stop as soon as you come across data that is not yours, do not keep or share it, and tell us in your report what you saw;
+- follow Microsoft's [Rules of Engagement](https://www.microsoft.com/en-us/msrc/pentest-rules-of-engagement) when you test the platform, because it runs on Microsoft's cloud;
+- delete any data you obtained as soon as you have reported the problem, and no later than when we ask you to;
+- keep the vulnerability confidential until it has been fixed, or until we have agreed on a publication date with you.
+
+Please do not:
+
+- view, copy, change or delete other people's data;
+- use credentials, keys or tokens that you find, other than to report them to us;
+- use a vulnerability to reach other systems, or to keep access;
+- carry out denial-of-service attacks, brute-force attacks or automated scans that generate heavy traffic;
+- use phishing or other social engineering, spam, malware, or attacks on our offices or equipment.
+
+## 5. What You Can Expect from Us
+
+- We confirm that we received your report within **three working days**.
+- We send you our assessment, and what we plan to do, within **ten working days**.
+- We aim to fix confirmed vulnerabilities within **60 days**, and serious ones sooner. If we need more time, for example because the fix depends on Microsoft, we tell you why.
+- We keep you informed of our progress and let you know when the problem is fixed.
+- We treat your report as confidential. We use your personal data only to handle your report, and do not share it with others without your permission unless the law requires us to.
+- If you want to publish your findings, we will agree on the timing and content with you.
+- If you were the first to report a vulnerability, we will gladly credit you when we publish about it, if you would like that.
+
+We do not run a bug bounty programme and do not pay for reports.
+
+## 6. Legal Position
+
+If you act in good faith and follow this policy, we will not take legal action against you or file a police report about your research. For research that follows this policy, section 4 of this policy takes precedence over the restrictions on access and automated tools in our [Terms of Service](/legal/terms_of_service).
+
+This promise applies only to Modelverse B.V. We cannot speak for Microsoft, our customers or other third parties. The Dutch Public Prosecution Service also makes its own decision on whether to prosecute.
+
+If you are not sure whether something is allowed, ask us first at [secops@modelverse.online](mailto:secops@modelverse.online).
+
+## 7. Reports We Usually Do Not Act On
+
+We may close a report without further action if it has no realistic security impact. Examples are:
+
+- output from automated scanners without evidence that the problem can be exploited;
+- missing HTTP security headers or cookie flags without a working attack;
+- version numbers or other public, non-sensitive information being visible;
+- clickjacking on pages without sensitive actions;
+- remarks about SPF, DKIM or DMARC settings without proof that email can be spoofed;
+- problems that only occur in outdated browsers or on a device that has already been compromised.
+
+For questions about using the platform, or faults that have nothing to do with security, contact [support@modelverse.online](mailto:support@modelverse.online).
+
+## 8. Changes to This Policy
+
+We may update this policy from time to time. The latest version is always available on this page.
+
+**Modelverse B.V.**  
+Wilhelmina van Pruisenweg 104  
+2595 AN The Hague  
+The Netherlands

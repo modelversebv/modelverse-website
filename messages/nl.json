@@ -32,7 +32,8 @@
         "title": "Juridisch",
         "privacy_policy": "Privacybeleid",
         "terms_of_service": "Gebruiksvoorwaarden",
-        "cookie_policy": "Cookiebeleid"
+        "cookie_policy": "Cookiebeleid",
+        "responsible_disclosure": "Responsible disclosure"
       }
     },
     "security_compliance": "Security & Compliance",

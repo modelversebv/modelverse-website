@@ -75,3 +75,4 @@ Modelverse was founded in 2023 by Ben Krutzen (CEO/CTO), Reshma Pandohi Mishre (
 - [Privacy Policy](https://modelverse.online/legal/privacy_policy)
 - [Terms of Service](https://modelverse.online/legal/terms_of_service)
 - [Cookie Policy](https://modelverse.online/legal/cookie_policy)
+- [Responsible Disclosure](https://modelverse.online/legal/responsible_disclosure)
