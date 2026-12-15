@@ -39,6 +39,10 @@ export function Footer({ onManagePrivacy }: FooterProps) {
         name: t('footer.sections.legal.cookie_policy'),
         href: `${prefix}/legal/cookie_policy`,
       },
+      {
+        name: t('footer.sections.legal.responsible_disclosure'),
+        href: `${prefix}/legal/responsible_disclosure`,
+      },
     ],
   }
 

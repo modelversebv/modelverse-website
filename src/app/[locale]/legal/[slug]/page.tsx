@@ -7,6 +7,9 @@ import CookiePolicy, { metadata as cookieMeta } from '@/legal/cookie_policy.mdx'
 import PrivacyPolicy, {
   metadata as privacyMeta,
 } from '@/legal/privacy_policy.mdx'
+import ResponsibleDisclosure, {
+  metadata as disclosureMeta,
+} from '@/legal/responsible_disclosure.mdx'
 import TermsOfService, {
   metadata as termsMeta,
 } from '@/legal/terms_of_service.mdx'
@@ -23,6 +26,10 @@ type LegalMeta = {
 const pages: Record<string, { Component: MDXContent; meta: LegalMeta }> = {
   cookie_policy: { Component: CookiePolicy, meta: cookieMeta as LegalMeta },
   privacy_policy: { Component: PrivacyPolicy, meta: privacyMeta as LegalMeta },
+  responsible_disclosure: {
+    Component: ResponsibleDisclosure,
+    meta: disclosureMeta as LegalMeta,
+  },
   terms_of_service: { Component: TermsOfService, meta: termsMeta as LegalMeta },
 }
 
