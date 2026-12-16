@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next'
 
 import { metadata as cookieMeta } from '@/legal/cookie_policy.mdx'
 import { metadata as privacyMeta } from '@/legal/privacy_policy.mdx'
+import { metadata as disclosureMeta } from '@/legal/responsible_disclosure.mdx'
 import { metadata as termsMeta } from '@/legal/terms_of_service.mdx'
 import { getAllArticles } from '@/lib/articles'
 import { SUPPORTED_LOCALES } from '@/lib/locales'
@@ -24,6 +25,10 @@ const LEGAL_PAGES: { slug: string; last_updated: string }[] = [
   { slug: 'privacy_policy', last_updated: privacyMeta.last_updated as string },
   { slug: 'terms_of_service', last_updated: termsMeta.last_updated as string },
   { slug: 'cookie_policy', last_updated: cookieMeta.last_updated as string },
+  {
+    slug: 'responsible_disclosure',
+    last_updated: disclosureMeta.last_updated as string,
+  },
 ]
 
 function localeUrl(locale: string, path: string) {

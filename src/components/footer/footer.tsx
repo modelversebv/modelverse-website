@@ -39,6 +39,10 @@ export function Footer({ onManagePrivacy }: FooterProps) {
         name: t('footer.sections.legal.cookie_policy'),
         href: `${prefix}/legal/cookie_policy`,
       },
+      {
+        name: t('footer.sections.legal.responsible_disclosure'),
+        href: `${prefix}/legal/responsible_disclosure`,
+      },
     ],
   }
 
@@ -76,7 +80,7 @@ export function Footer({ onManagePrivacy }: FooterProps) {
             </div>
           </div>
 
-          <div className="flex shrink-0 flex-col gap-8 md:ml-auto md:flex-row md:items-center-safe">
+          <div className="flex shrink-0 flex-col gap-8 md:ml-auto md:flex-row md:items-start md:self-center">
             {Object.entries(footerLinks).map(([section, links]) => (
               <div key={section} className="flex flex-col gap-2">
                 <p className="font-bold">{section}</p>
@@ -115,7 +119,7 @@ export function Footer({ onManagePrivacy }: FooterProps) {
               />
               <img
                 src="/images/badges/embed-badge-websitetest.svg"
-                alt="Email Test: 100%"
+                alt="Website Test: 100%"
                 className="max-h-9"
               />
             </div>
