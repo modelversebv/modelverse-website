@@ -14,6 +14,7 @@ type YouTubeEmbedProps = {
   blog?: boolean
 }
 
+/** YouTube player that loads only after the visitor consents to functional cookies; otherwise shows a consent prompt. */
 export function YouTubeEmbed({
   videoId,
   title,
@@ -69,6 +70,8 @@ export function YouTubeEmbed({
           src={`https://www.youtube.com/embed/${videoId}`}
           title={title || 'YouTube video'}
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;"
+          // YouTube refuses embeds without a referrer (Error 153); the site's own policy sends none
+          referrerPolicy="strict-origin-when-cross-origin"
           allowFullScreen
         ></iframe>
       ) : (
